@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test.describe('Gerald Alford Landing Page', () => {
+test.describe('Dr. Gerald Alford Landing Page', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/');
   });
@@ -10,9 +10,9 @@ test.describe('Gerald Alford Landing Page', () => {
     await expect(page.locator('.landing-page')).toBeVisible();
   });
 
-  test('should display Gerald Alford name and title', async ({ page }) => {
+  test('should display Dr. Gerald Alford name and title', async ({ page }) => {
     // Check hero section content
-    await expect(page.locator('.name')).toContainText('Gerald Alford');
+    await expect(page.locator('.name')).toContainText('Dr. Gerald Alford');
     await expect(page.locator('.title')).toContainText('Certified Life Coach & Christian Minister');
   });
 
@@ -140,7 +140,7 @@ test.describe('Gerald Alford Landing Page', () => {
   test('should display footer', async ({ page }) => {
     // Check footer content
     await expect(page.locator('.footer')).toBeVisible();
-    await expect(page.locator('.footer p')).toContainText('Gerald Alford. All rights reserved');
+    await expect(page.locator('.footer p')).toContainText('Dr. Gerald Alford. All rights reserved');
     await expect(page.locator('.footer-tagline')).toContainText('Building lives through faith, one soul at a time');
   });
 
@@ -208,7 +208,7 @@ test.describe('Gerald Alford Landing Page', () => {
   test('should have proper accessibility attributes', async ({ page }) => {
     // Check alt text for profile image
     const profileImage = page.locator('.profile-photo');
-    await expect(profileImage).toHaveAttribute('alt', 'Gerald Alford - Certified Life Coach & Minister');
+    await expect(profileImage).toHaveAttribute('alt', 'Dr. Gerald Alford - Certified Life Coach & Minister');
 
     // Check alt text for gallery images
     const galleryImages = page.locator('.gallery-photo');

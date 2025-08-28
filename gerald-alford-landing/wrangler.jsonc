@@ -1,0 +1,10 @@
+{
+  // Cloudflare Worker config for static asset hosting of Angular build
+  "name": "gerald-alford-landing",
+  "compatibility_date": "2025-08-28",
+  "assets": {
+    "directory": "./dist/gerald-alford-landing"
+  }
+}
+
+
