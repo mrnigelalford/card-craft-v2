@@ -180,7 +180,7 @@ test.describe('Dr. Gerald Alford Landing Page', () => {
 
   test('should have proper meta information', async ({ page }) => {
     // Check page title
-    await expect(page).toHaveTitle('GeraldAlfordLanding');
+    await expect(page).toHaveTitle('Dr. Gerald Alford');
 
     // Check if the page has proper meta tags
     const metaDescription = page.locator('meta[name="description"]');
